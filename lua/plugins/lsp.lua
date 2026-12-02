@@ -20,21 +20,13 @@ return {
     "neovim/nvim-lspconfig",
     opts = {
       servers = {
-        jedi_language_server = {},
+        ty = {
+          mason = false,
+        },
         rust_analyzer = {
           mason = false,
         },
       },
-      -- setup = {
-      --   pyright = function()
-      --     require("lazyvim.util").lsp.on_attach(function(client, _)
-      --       if client.name == "basedpyright" then
-      --         -- disable hover in favor of jedi-language-server
-      --         client.server_capabilities.hoverProvider = false
-      --       end
-      --     end)
-      --   end,
-      -- },
     },
   },
   {
