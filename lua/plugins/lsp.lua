@@ -23,6 +23,9 @@ return {
         ty = {
           mason = false,
         },
+        clangd = {
+          mason = false,
+        },
         rust_analyzer = {
           mason = false,
         },
